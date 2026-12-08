@@ -1,4 +1,4 @@
-//Two-Pass Hash Map approach
+//Algorithmic pattern: String Traversal → Vertical Scanning
 class Solution{
 public:
     string longestCommonPrefix(vector<string>& strs){
