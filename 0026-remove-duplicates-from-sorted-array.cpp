@@ -1,3 +1,4 @@
+//Algorithmic pattern: Two Pointers → Read and Write Pointers (Fast and Slow Pointers).
 class Solution{
 public:
     int removeDuplicates(vector<int>& nums){
