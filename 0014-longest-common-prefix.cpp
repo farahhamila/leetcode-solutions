@@ -1,3 +1,4 @@
+//Two-Pass Hash Map approach
 class Solution{
 public:
     string longestCommonPrefix(vector<string>& strs){
